@@ -1,0 +1,20 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>MeetNotes AI</title>
+<style>
+*{box-sizing:border-box}body{margin:5vh auto;padding:0 5%;max-width:1120px;background:#f2f5f8;color:#182941;font:16px/1.5 system-ui}header{color:#146858;letter-spacing:2px;font-weight:700}h1{letter-spacing:-1.5px;margin:10px 0}section{background:white;border:1px solid #dae2e9;padding:23px;border-radius:18px;margin:15px 0}button,input,textarea,select{padding:12px;border-radius:9px;font:inherit;border:1px solid #cad6df;max-width:100%;margin:4px 0}button{background:#e6f1ef;color:#12584f;cursor:pointer;font-weight:600}button.primary{background:#126659;color:white}button:disabled{opacity:.45}textarea,video,select{width:100%}textarea{height:340px}pre{white-space:pre-wrap}#status{color:#98351f}h2{font-size:19px;margin:0 0 10px}small{display:block;color:#536581}video{max-height:300px}
+</style>
+<header>◉ MEETNOTES AI</header><h1>Digitalization &amp; AI</h1><small>IIM Lucknow · Sunday sessions</small>
+<p id=status role=status></p>
+<section id=login><h2>Private workspace</h2><input id=key type=password placeholder="Owner password"> <button class=primary id=enter>Open notebook</button></section>
+<main hidden id=workspace>
+<section><h2>Record a class</h2><input id=topic placeholder="Session topic"><br>
+<label><input type=checkbox id=consent> I have permission to record and process this class in the cloud.</label><br>
+<button id=start class=primary>Choose Zoom tab</button> <button disabled id=stop>Stop & prepare notes</button>
+<small>Share tab audio and allow the microphone. Your mic stays live even if muted in Zoom. Use headphones.</small></section>
+<section id=history><h2>Class notebook</h2><input id=search placeholder="Search titles and notes"><select id=list></select>
+<div hidden id=editor><textarea id=notes aria-label="Notes preview"></textarea>
+<button id=generate>Regenerate draft</button> <button id=save>Save edits</button>
+<h2>Share reviewed notes</h2><label><input id=review type=checkbox> I reviewed the text above and have permission to share it.</label><br>
+<button id=share class=primary>Share notes…</button> <button id=copy>Copy notes</button> <button id=download>Download notes</button>
+<small>Choose recipients in your sharing app. Only the text above is included.</small>
+<details><summary>Private transcript & recordings</summary><pre id=transcript></pre><input type=number id=part min=1 value=1><button id=play>Play segment</button><video controls id=player></video></details></div></section></main>
+<script type=module src="/app.js"></script></html>
